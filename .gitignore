@@ -1,0 +1,22 @@
+# No data is distributed with this repository
+data/
+*.parquet
+*.xlsx
+*.xls
+*.csv
+*.png
+*.RData
+.Rhistory
+
+# Generated results
+paper/*
+!paper/revision_assets/
+paper/revision_assets/*
+!paper/revision_assets/subgroup_labels_en.json
+
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
